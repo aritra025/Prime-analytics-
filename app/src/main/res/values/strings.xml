@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Prime Atlas</string>
+    <string name="app_tagline">Interactive Number Theory &amp; Computational Mathematics Lab</string>
+    <string name="nav_atlas">Atlas</string>
+    <string name="nav_algebra">Algebra</string>
+    <string name="nav_visuals">Visuals</string>
+    <string name="nav_compute">Compute</string>
+    <string name="nav_research">Research</string>
+    <string name="ceiling_label">Upper Bound N</string>
+    <string name="hero_banner_cd">Prime spiral constellation hero illustration</string>
+    <string name="toggle_theme_cd">Toggle dark and light theme</string>
+    <string name="computing_label">Computing prime telemetry…</string>
+    <string name="empty_filter_title">No matching primes</string>
+    <string name="empty_filter_hint">Relax one of the constraints or raise the upper bound N to reveal more primes.</string>
+    <string name="play_animation_cd">Play number line animation</string>
+    <string name="pause_animation_cd">Pause number line animation</string>
+    <string name="reset_animation_cd">Reset animation</string>
+    <string name="benchmark_run">Run Live Benchmark</string>
+    <string name="reset_filters">Reset Filters</string>
+</resources>

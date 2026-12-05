@@ -1,0 +1,6 @@
+{
+  "name": "Prime Atlas",
+  "description": "Comprehensive mathematical, statistical, geometric, and algorithmic prime number analysis workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
